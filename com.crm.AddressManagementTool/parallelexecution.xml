@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite" parallel="tests">
+  <test thread-count="2" name="Test1">
+  <parameter name="browser" value="chrome"></parameter>
+    <classes>
+     <class name="com.crm.AddressManagementTool.Organization.CreateOrganization"/> 
+    </classes>
+  </test> <!-- Test -->
+
+  <test thread-count="2" name="Test2">
+  <parameter name="browser" value="firefox"></parameter>
+    <classes>
+        <class name="com.crm.AddressManagementTool.Organization.CreateOrganization2"/>
+    </classes>
+  </test>
+  
+</suite> <!-- Suite -->
