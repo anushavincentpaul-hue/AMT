@@ -16,7 +16,7 @@ import ObjectRepos.OrganizationPage;
 
 @Listeners(ListenerImplimentation.class)
 
-public class CreateOrganization extends BaseClass
+public class CreateOrganizationTest extends BaseClass
 {
 	@Test
 	public void organization1() throws EncryptedDocumentException, IOException, InterruptedException
